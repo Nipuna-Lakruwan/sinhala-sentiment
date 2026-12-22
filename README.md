@@ -62,10 +62,10 @@ Macro-F1 (3 classes: negative / neutral / positive) on held-out test sets, with 
 
 All four datasets are public on the Hugging Face Hub and are downloaded, pinned to a commit, by `scripts/download.py`:
 
-- [sinhala-nlp/sinhala-sentiment-analysis](https://huggingface.co/datasets/sinhala-nlp/sinhala-sentiment-analysis) — Sinhala news comments.
-- [NLPC-UOM/Sinhala-English-Code-Mixed-Code-Switched-Dataset](https://huggingface.co/datasets/NLPC-UOM/Sinhala-English-Code-Mixed-Code-Switched-Dataset) — code-mixed telecom comments, University of Moratuwa.
-- [theekshana/sinhala-news-sentiment-classification](https://huggingface.co/datasets/theekshana/sinhala-news-sentiment-classification) — a re-annotation of the above, used train-only.
-- [Azri-Muhsin/sinhala-news-comment-sentiment](https://huggingface.co/datasets/Azri-Muhsin/sinhala-news-comment-sentiment) — verified to be a copy of sinhala-nlp, not loaded.
+- [sinhala-nlp/sinhala-sentiment-analysis](https://huggingface.co/datasets/sinhala-nlp/sinhala-sentiment-analysis): Sinhala news comments.
+- [NLPC-UOM/Sinhala-English-Code-Mixed-Code-Switched-Dataset](https://huggingface.co/datasets/NLPC-UOM/Sinhala-English-Code-Mixed-Code-Switched-Dataset): code-mixed telecom comments, University of Moratuwa.
+- [theekshana/sinhala-news-sentiment-classification](https://huggingface.co/datasets/theekshana/sinhala-news-sentiment-classification): a re-annotation of the above, used train-only.
+- [Azri-Muhsin/sinhala-news-comment-sentiment](https://huggingface.co/datasets/Azri-Muhsin/sinhala-news-comment-sentiment): verified to be a copy of sinhala-nlp, not loaded.
 
 Romanisation uses the rule-based transliterator from
 [singlish-sinhala-translit](https://github.com/Nipuna-Lakruwan/singlish-sinhala-translit).
