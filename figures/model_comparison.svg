@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="70" y="34" font-size="22" font-weight="700" fill="#1f2933">Three test slices, four approaches</text>
+<text x="70" y="58" font-size="14" fill="#8a94a6">Macro-F1 with 95% bootstrap CI on held-out test sets</text>
+<line x1="70" y1="374.0" x2="870" y2="374.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="378.0" font-size="12" fill="#8a94a6" text-anchor="end">0.0</text>
+<line x1="70" y1="318.4" x2="870" y2="318.4" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="322.4" font-size="12" fill="#8a94a6" text-anchor="end">0.2</text>
+<line x1="70" y1="262.8" x2="870" y2="262.8" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="266.8" font-size="12" fill="#8a94a6" text-anchor="end">0.3</text>
+<line x1="70" y1="207.2" x2="870" y2="207.2" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="211.2" font-size="12" fill="#8a94a6" text-anchor="end">0.5</text>
+<line x1="70" y1="151.6" x2="870" y2="151.6" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="155.6" font-size="12" fill="#8a94a6" text-anchor="end">0.6</text>
+<line x1="70" y1="96.0" x2="870" y2="96.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="100.0" font-size="12" fill="#8a94a6" text-anchor="end">0.8</text>
+<text x="203.3" y="398" font-size="13" fill="#1f2933" text-anchor="middle">Sinhala news</text>
+<rect x="107.3" y="146.6" width="64.0" height="227.4" fill="#2563eb" rx="2"/>
+<line x1="139.3" y1="157.0" x2="139.3" y2="136.7" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="136.3" y1="136.7" x2="142.3" y2="136.7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="139.3" y="141.6" font-size="11" fill="#1f2933" text-anchor="middle">0.65</text>
+<rect x="171.3" y="143.7" width="64.0" height="230.3" fill="#d97706" rx="2"/>
+<line x1="203.3" y1="154.6" x2="203.3" y2="133.3" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="200.3" y1="133.3" x2="206.3" y2="133.3" stroke="#1f2933" stroke-width="1.3"/>
+<text x="203.3" y="138.7" font-size="11" fill="#1f2933" text-anchor="middle">0.66</text>
+<rect x="235.3" y="193.4" width="64.0" height="180.6" fill="#0d9488" rx="2"/>
+<line x1="267.3" y1="220.1" x2="267.3" y2="169.3" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="264.3" y1="169.3" x2="270.3" y2="169.3" stroke="#1f2933" stroke-width="1.3"/>
+<text x="267.3" y="188.4" font-size="11" fill="#1f2933" text-anchor="middle">0.52</text>
+<text x="470.0" y="398" font-size="13" fill="#1f2933" text-anchor="middle">Code-mixed</text>
+<text x="470.0" y="414" font-size="13" fill="#1f2933" text-anchor="middle">(real Singlish)</text>
+<rect x="374.0" y="137.6" width="64.0" height="236.4" fill="#2563eb" rx="2"/>
+<line x1="406.0" y1="150.5" x2="406.0" y2="124.7" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="403.0" y1="124.7" x2="409.0" y2="124.7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="406.0" y="132.6" font-size="11" fill="#1f2933" text-anchor="middle">0.68</text>
+<rect x="438.0" y="141.8" width="64.0" height="232.2" fill="#d97706" rx="2"/>
+<line x1="470.0" y1="152.8" x2="470.0" y2="131.2" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="467.0" y1="131.2" x2="473.0" y2="131.2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="470.0" y="136.8" font-size="11" fill="#1f2933" text-anchor="middle">0.67</text>
+<rect x="502.0" y="185.8" width="64.0" height="188.2" fill="#0d9488" rx="2"/>
+<line x1="534.0" y1="215.3" x2="534.0" y2="158.6" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="531.0" y1="158.6" x2="537.0" y2="158.6" stroke="#1f2933" stroke-width="1.3"/>
+<text x="534.0" y="180.8" font-size="11" fill="#1f2933" text-anchor="middle">0.54</text>
+<text x="736.7" y="398" font-size="13" fill="#1f2933" text-anchor="middle">News romanised</text>
+<text x="736.7" y="414" font-size="13" fill="#1f2933" text-anchor="middle">(synthetic Singlish)</text>
+<rect x="640.7" y="155.7" width="64.0" height="218.3" fill="#2563eb" rx="2"/>
+<line x1="672.7" y1="167.2" x2="672.7" y2="146.6" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="669.7" y1="146.6" x2="675.7" y2="146.6" stroke="#1f2933" stroke-width="1.3"/>
+<text x="672.7" y="150.7" font-size="11" fill="#1f2933" text-anchor="middle">0.63</text>
+<rect x="704.7" y="203.9" width="64.0" height="170.1" fill="#d97706" rx="2"/>
+<line x1="736.7" y1="215.7" x2="736.7" y2="192.9" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="733.7" y1="192.9" x2="739.7" y2="192.9" stroke="#1f2933" stroke-width="1.3"/>
+<text x="736.7" y="198.9" font-size="11" fill="#1f2933" text-anchor="middle">0.49</text>
+<rect x="768.7" y="225.8" width="64.0" height="148.2" fill="#0d9488" rx="2"/>
+<line x1="800.7" y1="252.0" x2="800.7" y2="203.5" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="797.7" y1="203.5" x2="803.7" y2="203.5" stroke="#1f2933" stroke-width="1.3"/>
+<text x="800.7" y="220.8" font-size="11" fill="#1f2933" text-anchor="middle">0.43</text>
+<rect x="70" y="429" width="13" height="13" fill="#2563eb" rx="2"/>
+<text x="89" y="440" font-size="13" fill="#1f2933">Char TF-IDF + LR</text>
+<rect x="215.6" y="429" width="13" height="13" fill="#d97706" rx="2"/>
+<text x="234.6" y="440" font-size="13" fill="#1f2933">bge-m3 + LR</text>
+<rect x="323.2" y="429" width="13" height="13" fill="#0d9488" rx="2"/>
+<text x="342.2" y="440" font-size="13" fill="#1f2933">Qwen2.5-7B (few-shot)</text>
+<text x="870" y="458" font-size="11" fill="#8a94a6" text-anchor="end">LLM scored on 200 sampled comments per slice</text>
+</svg>

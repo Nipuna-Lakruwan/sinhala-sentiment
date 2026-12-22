@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="70" y="34" font-size="22" font-weight="700" fill="#1f2933">Romanised Singlish is the hard part</text>
+<text x="70" y="58" font-size="14" fill="#8a94a6">Character TF-IDF + logistic regression, macro-F1 with 95% bootstrap CI</text>
+<line x1="70" y1="374.0" x2="870" y2="374.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="378.0" font-size="12" fill="#8a94a6" text-anchor="end">0.0</text>
+<line x1="70" y1="318.4" x2="870" y2="318.4" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="322.4" font-size="12" fill="#8a94a6" text-anchor="end">0.2</text>
+<line x1="70" y1="262.8" x2="870" y2="262.8" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="266.8" font-size="12" fill="#8a94a6" text-anchor="end">0.3</text>
+<line x1="70" y1="207.2" x2="870" y2="207.2" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="211.2" font-size="12" fill="#8a94a6" text-anchor="end">0.5</text>
+<line x1="70" y1="151.6" x2="870" y2="151.6" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="155.6" font-size="12" fill="#8a94a6" text-anchor="end">0.6</text>
+<line x1="70" y1="96.0" x2="870" y2="96.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="60" y="100.0" font-size="12" fill="#8a94a6" text-anchor="end">0.8</text>
+<text x="270.0" y="398" font-size="13" fill="#1f2933" text-anchor="middle">Sinhala news</text>
+<text x="270.0" y="414" font-size="13" fill="#1f2933" text-anchor="middle">(native script)</text>
+<rect x="126.0" y="141.9" width="144.0" height="232.1" fill="#e11d48" rx="2"/>
+<line x1="198.0" y1="152.3" x2="198.0" y2="131.8" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="195.0" y1="131.8" x2="201.0" y2="131.8" stroke="#1f2933" stroke-width="1.3"/>
+<text x="198.0" y="136.9" font-size="11" fill="#1f2933" text-anchor="middle">0.67</text>
+<rect x="270.0" y="146.6" width="144.0" height="227.4" fill="#0d9488" rx="2"/>
+<line x1="342.0" y1="157.0" x2="342.0" y2="136.7" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="339.0" y1="136.7" x2="345.0" y2="136.7" stroke="#1f2933" stroke-width="1.3"/>
+<text x="342.0" y="141.6" font-size="11" fill="#1f2933" text-anchor="middle">0.65</text>
+<text x="670.0" y="398" font-size="13" fill="#1f2933" text-anchor="middle">Same comments in</text>
+<text x="670.0" y="414" font-size="13" fill="#1f2933" text-anchor="middle">Singlish (romanised)</text>
+<rect x="526.0" y="240.3" width="144.0" height="133.7" fill="#e11d48" rx="2"/>
+<line x1="598.0" y1="251.1" x2="598.0" y2="229.2" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="595.0" y1="229.2" x2="601.0" y2="229.2" stroke="#1f2933" stroke-width="1.3"/>
+<text x="598.0" y="235.3" font-size="11" fill="#1f2933" text-anchor="middle">0.38</text>
+<rect x="670.0" y="155.7" width="144.0" height="218.3" fill="#0d9488" rx="2"/>
+<line x1="742.0" y1="167.2" x2="742.0" y2="146.6" stroke="#1f2933" stroke-width="1.3"/>
+<line x1="739.0" y1="146.6" x2="745.0" y2="146.6" stroke="#1f2933" stroke-width="1.3"/>
+<text x="742.0" y="150.7" font-size="11" fill="#1f2933" text-anchor="middle">0.63</text>
+<rect x="70" y="429" width="13" height="13" fill="#e11d48" rx="2"/>
+<text x="89" y="440" font-size="13" fill="#1f2933">Trained on native script only</text>
+<rect x="314.4" y="429" width="13" height="13" fill="#0d9488" rx="2"/>
+<text x="333.4" y="440" font-size="13" fill="#1f2933">+ romanised training copies</text>
+<text x="870" y="458" font-size="11" fill="#8a94a6" text-anchor="end">3 open datasets, deduplicated, leak-free splits</text>
+</svg>

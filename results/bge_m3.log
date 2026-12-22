@@ -1,0 +1,18 @@
+train 64/23725 25/s
+train 3264/23725 31/s
+train 6464/23725 26/s
+train 9664/23725 24/s
+train 12864/23725 23/s
+train 16064/23725 23/s
+train 19264/23725 21/s
+train 22464/23725 20/s
+train_rom 64/15995 17/s
+train_rom 3264/15995 16/s
+train_rom 6464/15995 17/s
+train_rom 9664/15995 18/s
+train_rom 12864/15995 16/s
+test_news 64/884 19/s
+test_codemixed 64/1295 19/s
+test_news_romanised 64/884 13/s
+all_train {'news': 0.627, 'codemixed': 0.687, 'news_romanised': 0.361}
+all_train+romanised {'news': 0.633, 'codemixed': 0.66, 'news_romanised': 0.476}

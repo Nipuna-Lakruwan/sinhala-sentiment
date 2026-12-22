@@ -1,0 +1,36 @@
+[project]
+name = "sinhala-sentiment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nipuna Lakruwan", email = "laknipsa@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "huggingface-hub>=2.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "peft>=0.22.0",
+    "pyarrow>=26.0.1",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "sentencepiece>=0.2.3",
+    "singlish-sinhala-translit",
+    "torch>=2.15.0",
+    "transformers>=5.24.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+singlish-sinhala-translit = { git = "https://github.com/Nipuna-Lakruwan/singlish-sinhala-translit" }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
