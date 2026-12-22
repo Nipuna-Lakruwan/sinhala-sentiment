@@ -60,12 +60,15 @@ def bar_chart(path, title, subtitle, groups, series, ymax=0.8, note=""):
             bh = ph * (v / ymax)
             y = T + ph - bh
             s.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{bh:.1f}" fill="{color}" rx="2"/>')
+            label_y = y - 6
             if lo is not None and hi is not None:
                 yl, yh = T + ph - ph * (lo / ymax), T + ph - ph * (hi / ymax)
                 cx = x + bw / 2
                 s.append(f'<line x1="{cx:.1f}" y1="{yl:.1f}" x2="{cx:.1f}" y2="{yh:.1f}" stroke="{INK}" stroke-width="1.3"/>')
                 s.append(f'<line x1="{cx-3:.1f}" y1="{yh:.1f}" x2="{cx+3:.1f}" y2="{yh:.1f}" stroke="{INK}" stroke-width="1.3"/>')
-            s.append(f'<text x="{x+bw/2:.1f}" y="{y-5:.1f}" font-size="11" fill="{INK}" text-anchor="middle">{v:.2f}</text>')
+                s.append(f'<line x1="{cx-3:.1f}" y1="{yl:.1f}" x2="{cx+3:.1f}" y2="{yl:.1f}" stroke="{INK}" stroke-width="1.3"/>')
+                label_y = yh - 6
+            s.append(f'<text x="{x+bw/2:.1f}" y="{label_y:.1f}" font-size="11" fill="{INK}" text-anchor="middle">{v:.2f}</text>')
     # legend
     lx = L
     ly = H - 30
